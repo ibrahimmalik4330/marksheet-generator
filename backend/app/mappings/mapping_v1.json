@@ -1,0 +1,73 @@
+{
+  "version": "v1",
+  "description": "Mapping configuration for marksheet generation. Maps Excel columns to PDF form fields.",
+
+  "excel_config": {
+    "sheet_name": "Marksheets",
+    "header_row": 5,
+    "data_start_row": 6,
+    "metadata": {
+      "exam_name": { "cell": "B1" },
+      "class": { "cell": "B2" },
+      "grading": { "cell": "B3" },
+      "issued_date": { "cell": "B4" }
+    }
+  },
+
+  "excel_to_pdf": {
+    "gr_no`": "gr_no",
+    "student_name": "student_name",
+    "father_name": "father_name",
+    "english(100)": "english",
+    "maths(100)": "maths",
+    "science(100)": "science",
+    "social_studies(100)": "social_studies",
+    "computer_studies(50)": "computer_studies",
+    "chemistry(100)": "chemistry",
+    "physics(100)": "physics",
+    "urdu(100)": "urdu",
+    "islamiat(100)": "islamiat",
+    "sindhi(50)": "sindhi",
+    "total": "total",
+    "percentage": "percentage",
+    "attendance_out_of": "attendance_out_of",
+    "behaviour": "behaviour",
+    "teachers_remarks": "teachers_remarks"
+  },
+
+  "remarks": {},
+
+  "metadata_to_pdf": {
+    "exam_name": "exam_name",
+    "class": "grade",
+    "max_total": "max_total",
+    "issued_date": "issued_date"
+  },
+
+  "validation": {
+    "unique_field": "gr_no`",
+    "numeric_fields": [
+      "english(100)",
+      "maths(100)",
+      "science(100)",
+      "social_studies(100)",
+      "computer_studies(50)",
+      "chemistry(100)",
+      "physics(100)",
+      "urdu(100)",
+      "islamiat(100)",
+      "sindhi(50)",
+      "total"
+    ],
+    "percentage_field": "percentage",
+    "total_field": "total",
+    "max_marks_metadata": "max_total"
+  },
+
+  "pdf_style": {
+    "font_size": 12,
+    "text_color": [0, 0, 0]
+  },
+
+  "optional_fields": ["attendance_out_of"]
+}

@@ -1,0 +1,20 @@
+# Backend dependencies for marksheet generator
+
+# Web framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Excel parsing
+openpyxl>=3.1.2
+
+# PDF handling (fillable PDFs)
+pypdf>=3.17.0
+
+# PDF fallback (static PDFs - coordinate-based writing)
+reportlab>=4.0.0
+
+# File upload handling
+python-multipart>=0.0.6
+
+# Type hints
+pydantic>=2.5.0
